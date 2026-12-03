@@ -1,0 +1,47 @@
+AI LITERACY FOR CS — BEFORE YOU ACCEPT THE ANSWER
+ENC 3600 | Reusable verification checklist
+
+SPECIFY
+[ ] Check the relevant course, workplace, and tool-use policies.
+[ ] State the task, inputs, expected outputs, versions, and constraints.
+[ ] Decide what you need to learn and what decisions you will retain.
+[ ] Remove credentials, personal data, and private code; use synthetic examples.
+
+ISOLATE
+[ ] Separate API claims, behavior, complexity, and ethical assumptions.
+[ ] Flag citations, packages, and methods that need independent checking.
+
+CHECK
+[ ] Find official documentation for the exact environment/version.
+[ ] Confirm each source exists and supports the specific claim.
+[ ] Read generated code and commands before running them.
+[ ] Trace a small example manually; predict the result first.
+[ ] Run targeted tests in a suitable isolated environment.
+
+CHALLENGE
+[ ] Try empty input, one item, boundaries, duplicates, and missing values.
+[ ] Check assumptions: ordering, types, size, dependencies, and permissions.
+[ ] Distinguish observed timing from an asymptotic argument.
+[ ] For data work, inspect class balance, leakage, and group outcomes.
+[ ] Ask who benefits, who can be harmed, and how errors can be contested.
+[ ] Remember: another AI answer is not independent proof.
+
+DECIDE
+[ ] Accept, revise, or reject based on evidence; record remaining limits.
+[ ] Explain the code and reasoning in my own words.
+[ ] Check provenance/licenses and acknowledge AI use as required.
+[ ] Keep meaningful oversight of any agent's tools and permissions.
+
+EVIDENCE RECORD
+Task:
+Tool/model and date (if known):
+Important prompt revisions:
+Claim checked:
+Documentation and version:
+Test input / expected / actual:
+Affected people or data:
+Decision and reason:
+Remaining uncertainty:
+
+Adapted conceptually from Digital Promise's understand/evaluate/use framework.
+See the website's Sources section for the course readings and primary references.
